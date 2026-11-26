@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Playlist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main id="app">
+
+    <!-- TRANG 1 -->
+    <section class="page active" id="page1">
+      <img class="background" src="1/1.jpg" alt="">
+      <button class="image-btn start-btn" data-action="page2" aria-label="Start">
+        <img src="1/1.1.jpg" alt="">
+      </button>
+    </section>
+
+    <!-- TRANG 2 -->
+    <section class="page" id="page2">
+      <img class="background" src="2/2.jpg" alt="Playlist">
+
+      <button class="image-btn playlist-btn p21" data-action="page3" aria-label="Song 1">
+        <img src="2/2.1.jpg" alt="">
+      </button>
+      <button class="image-btn playlist-btn p22" data-action="page4" aria-label="Song 2">
+        <img src="2/2.2.jpg" alt="">
+      </button>
+      <button class="image-btn playlist-btn p23" data-action="page5" aria-label="Song 3">
+        <img src="2/2.3.jpg" alt="">
+      </button>
+      <button class="image-btn playlist-btn p24" data-action="page6" aria-label="Song 4">
+        <img src="2/2.4.jpg" alt="">
+      </button>
+      <button class="image-btn playlist-btn p25" data-action="page7" aria-label="Song 5">
+        <img src="2/2.5.jpg" alt="">
+      </button>
+      <button class="image-btn playlist-btn p26" data-action="page8" aria-label="Song 6">
+        <img src="2/2.6.jpg" alt="">
+      </button>
+      <button class="image-btn playlist-btn p27" data-action="page9" aria-label="Song 7">
+        <img src="2/2.7.jpg" alt="">
+      </button>
+
+      <button class="image-btn end-menu-btn" data-action="page10" aria-label="End">
+        <img src="2/e.jpg" alt="">
+      </button>
+    </section>
+
+    <!-- TRANG 3 -->
+    <section class="page music-page" id="page3">
+      <img class="background" src="3/3.jpg" alt="">
+      <button class="image-btn control-btn stop-btn" data-action="toggleMusic" aria-label="Play or pause">
+        <img src="3/s.jpg" alt="">
+      </button>
+      <button class="image-btn control-btn back-btn" data-action="page2" aria-label="Back">
+        <img src="3/b.jpg" alt="">
+      </button>
+    </section>
+
+    <!-- TRANG 4 -->
+    <section class="page music-page" id="page4">
+      <img class="background" src="4/4.jpg" alt="">
+      <button class="image-btn control-btn stop-btn" data-action="toggleMusic" aria-label="Play or pause">
+        <img src="4/s.jpg" alt="">
+      </button>
+      <button class="image-btn control-btn back-btn" data-action="page2" aria-label="Back">
+        <img src="4/b.jpg" alt="">
+      </button>
+    </section>
+
+    <!-- TRANG 5 -->
+    <section class="page music-page" id="page5">
+      <img class="background" src="5/5.jpg" alt="">
+      <button class="image-btn control-btn stop-btn" data-action="toggleMusic" aria-label="Play or pause">
+        <img src="5/s.jpg" alt="">
+      </button>
+      <button class="image-btn control-btn back-btn" data-action="page2" aria-label="Back">
+        <img src="5/b.jpg" alt="">
+      </button>
+    </section>
+
+    <!-- TRANG 6 -->
+    <section class="page music-page" id="page6">
+      <img class="background" src="6/6.jpg" alt="">
+      <button class="image-btn control-btn stop-btn" data-action="toggleMusic" aria-label="Play or pause">
+        <img src="6/s.jpg" alt="">
+      </button>
+      <button class="image-btn control-btn back-btn" data-action="page2" aria-label="Back">
+        <img src="6/b.jpg" alt="">
+      </button>
+    </section>
+
+    <!-- TRANG 7 -->
+    <section class="page music-page" id="page7">
+      <img class="background" src="7/7.jpg" alt="">
+      <button class="image-btn control-btn stop-btn" data-action="toggleMusic" aria-label="Play or pause">
+        <img src="7/s.jpg" alt="">
+      </button>
+      <button class="image-btn control-btn back-btn" data-action="page2" aria-label="Back">
+        <img src="7/b.jpg" alt="">
+      </button>
+    </section>
+
+    <!-- TRANG 8 -->
+    <section class="page music-page" id="page8">
+      <img class="background" src="8/8.jpg" alt="">
+      <button class="image-btn control-btn stop-btn" data-action="toggleMusic" aria-label="Play or pause">
+        <img src="8/s.jpg" alt="">
+      </button>
+      <button class="image-btn control-btn back-btn" data-action="page2" aria-label="Back">
+        <img src="8/b.jpg" alt="">
+      </button>
+    </section>
+
+    <!-- TRANG 9 -->
+    <section class="page music-page" id="page9">
+      <img class="background" src="9/9.jpg" alt="">
+      <button class="image-btn control-btn stop-btn" data-action="toggleMusic" aria-label="Play or pause">
+        <img src="9/s.jpg" alt="">
+      </button>
+      <button class="image-btn control-btn back-btn" data-action="page2" aria-label="Back">
+        <img src="9/b.jpg" alt="">
+      </button>
+    </section>
+
+    <!-- TRANG 10 -->
+    <section class="page" id="page10">
+      <img class="background" src="10/10.jpg" alt="">
+      <button class="image-btn final-end-btn" data-action="end" aria-label="The End">
+        <img src="10/end.jpg" alt="">
+      </button>
+    </section>
+
+    <!-- Audio -->
+    <audio id="music1" src="2/m1.mp3" preload="auto"></audio>
+    <audio id="music2" src="3/m2.mp3" preload="auto" loop></audio>
+    <audio id="music3" src="4/m3.mp3" preload="auto" loop></audio>
+    <audio id="music4" src="5/m4.mp3" preload="auto" loop></audio>
+    <audio id="music5" src="6/m5.mp3" preload="auto" loop></audio>
+    <audio id="music6" src="7/m6.mp3" preload="auto" loop></audio>
+    <audio id="music7" src="8/m7.mp3" preload="auto" loop></audio>
+    <audio id="music8" src="9/m8.mp3" preload="auto" loop></audio>
+    <audio id="music9" src="10/m9.mp3" preload="auto" loop></audio>
+
+    <div id="endedScreen" aria-hidden="true">
+      <span>THE END</span>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

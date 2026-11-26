@@ -1,0 +1,224 @@
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* =========================================================
+   PAGE
+   Mỗi trang giữ đúng tỉ lệ 16:9 của background 1920x1080.
+========================================================= */
+
+#app {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: #000;
+}
+
+.page {
+  position: absolute;
+  inset: 0;
+  display: none;
+  overflow: hidden;
+}
+
+.page.active {
+  display: block;
+}
+
+/* Background luôn vừa màn hình nhưng không bị méo/tràn. */
+.background {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* =========================================================
+   BUTTON CHUNG
+========================================================= */
+
+.image-btn {
+  position: absolute;
+  z-index: 10;
+  display: block;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  line-height: 0;
+  overflow: hidden;
+  transition: transform 0.15s ease;
+}
+
+.image-btn img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
+}
+
+.image-btn:hover {
+  transform: scale(1.06);
+}
+
+.image-btn:active {
+  transform: scale(0.97);
+}
+
+/* =========================================================
+   TRANG 1
+========================================================= */
+
+.start-btn {
+  width: 21.2%;
+  aspect-ratio: 407 / 190;
+  right: 5%;
+  top: 73%;
+}
+
+/* =========================================================
+   TRANG 2 - PLAYLIST
+   Các nút spider nằm gần từng dòng bài hát.
+========================================================= */
+
+.playlist-btn {
+  width: 5%;
+  aspect-ratio: 1;
+}
+
+/* Tọa độ được tính theo background 1920x1080 */
+.p21 { left: 42.2%; top: 5%; }
+.p22 { left: 42.2%; top: 17%; }
+.p23 { left: 42.2%; top: 30%; }
+.p24 { left: 42.2%; top: 42.5%; }
+.p25 { left: 42.2%; top: 55%; }
+.p26 { left: 42.2%; top: 68%; }
+.p27 { left: 42.2%; top: 81%; }
+
+.end-menu-btn {
+  width: 5%;
+  aspect-ratio: 432 / 500;
+  right: 10%;
+  bottom: 40%;
+}
+
+/* =========================================================
+   TRANG 3 - 9
+   s.jpg = play/pause
+   b.jpg = back
+   Nút nằm trên vùng đen của các background.
+========================================================= */
+
+.control-btn {
+  width: 5%;
+  aspect-ratio: 432 / 500;
+}
+
+/* Play / Pause */
+.stop-btn {
+  right: 2%;
+  bottom: 2.5%;
+}
+
+/* Back */
+.back-btn {
+  right: 10%;
+  bottom: 2.5%;
+}
+
+/* =========================================================
+   TRANG 10
+========================================================= */
+
+.final-end-btn {
+  width: 18%;
+  aspect-ratio: 365 / 291;
+  left: 10%;
+  bottom: 0%;
+}
+
+/* =========================================================
+   MÀN HÌNH KẾT THÚC
+========================================================= */
+
+#endedScreen {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  color: #fff;
+  font-size: clamp(30px, 6vw, 90px);
+  font-weight: 900;
+  letter-spacing: 0.15em;
+}
+
+#endedScreen.show {
+  display: flex;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-aspect-ratio: 16 / 9) {
+  .start-btn {
+    width: 30%;
+    left: 35%;
+    top: 67%;
+  }
+
+  .playlist-btn {
+    width: 6.5%;
+  }
+
+  .control-btn {
+    width: 11%;
+  }
+
+  .final-end-btn {
+    width: 24%;
+    left: 38%;
+  }
+}
+
+@media (max-width: 600px) {
+  .playlist-btn {
+    width: 7%;
+  }
+
+  .control-btn {
+    width: 13%;
+  }
+
+  .end-menu-btn {
+    width: 9%;
+  }
+}
